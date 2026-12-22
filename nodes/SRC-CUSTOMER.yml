@@ -1,69 +1,88 @@
 fileVersion: 1
 id: 6e55a296-d448-43ba-a56e-6298ff9075a6
 name: CUSTOMER
-type: Node
 operation:
-  type: sourceInput
-  sqlType: Source
+  database: ""
+  deployEnabled: true
+  description: ""
   locationName: SRC
-  name: CUSTOMER
   metadata:
     columns:
-      - name: C_CUSTKEY
-        dataType: NUMBER
-        description: "Customer key"
-        nullable: false
+      - appliedColumnTests: {}
         columnReference:
-          stepCounter: 6e55a296-d448-43ba-a56e-6298ff9075a6
           columnCounter: 624624ac-2835-4f19-afeb-eb0ea6eb995e
-      - name: C_NAME
-        dataType: TEXT
-        description: "Customer name"
-        nullable: true
-        columnReference:
           stepCounter: 6e55a296-d448-43ba-a56e-6298ff9075a6
+        config: {}
+        dataType: NUMBER
+        description: Customer key
+        name: C_CUSTKEY
+        nullable: false
+      - appliedColumnTests: {}
+        columnReference:
           columnCounter: 2ee17c9e-7ad4-4020-b945-c886a60efa6d
-      - name: C_ADDRESS
-        dataType: TEXT
-        description: "Customer address"
-        nullable: true
-        columnReference:
           stepCounter: 6e55a296-d448-43ba-a56e-6298ff9075a6
+        config: {}
+        dataType: TEXT
+        description: Customer name
+        name: C_NAME
+        nullable: true
+      - appliedColumnTests: {}
+        columnReference:
           columnCounter: 301cefcd-ccb3-4aa7-80ab-3364b79ad537
-      - name: C_NATIONKEY
-        dataType: NUMBER
-        description: "Nation key"
-        nullable: true
-        columnReference:
           stepCounter: 6e55a296-d448-43ba-a56e-6298ff9075a6
+        config: {}
+        dataType: TEXT
+        description: Customer address
+        name: C_ADDRESS
+        nullable: true
+      - appliedColumnTests: {}
+        columnReference:
           columnCounter: 858a0458-3e79-4040-8a40-21fb90950aa4
-      - name: C_PHONE
-        dataType: TEXT
-        description: "Phone number"
-        nullable: true
-        columnReference:
           stepCounter: 6e55a296-d448-43ba-a56e-6298ff9075a6
-          columnCounter: 82f35349-8d2f-4ece-a802-e35dddeac801
-      - name: C_ACCTBAL
+        config: {}
         dataType: NUMBER
-        description: "Account balance"
+        description: Nation key
+        name: C_NATIONKEY
         nullable: true
+      - appliedColumnTests: {}
         columnReference:
+          columnCounter: 82f35349-8d2f-4ece-a802-e35dddeac801
           stepCounter: 6e55a296-d448-43ba-a56e-6298ff9075a6
+        config: {}
+        dataType: TEXT
+        description: Phone number
+        name: C_PHONE
+        nullable: true
+      - appliedColumnTests: {}
+        columnReference:
           columnCounter: 380cb879-2009-42f5-8212-80757fd261b6
-      - name: C_MKTSEGMENT
-        dataType: TEXT
-        description: "Market segment"
-        nullable: true
-        columnReference:
           stepCounter: 6e55a296-d448-43ba-a56e-6298ff9075a6
+        config: {}
+        dataType: NUMBER
+        description: Account balance
+        name: C_ACCTBAL
+        nullable: true
+      - appliedColumnTests: {}
+        columnReference:
           columnCounter: b68969da-a49e-457a-bdc6-b01ce0423e25
-      - name: C_COMMENT
-        dataType: TEXT
-        description: "Comment"
-        nullable: true
-        columnReference:
           stepCounter: 6e55a296-d448-43ba-a56e-6298ff9075a6
+        config: {}
+        dataType: TEXT
+        description: Market segment
+        name: C_MKTSEGMENT
+        nullable: true
+      - appliedColumnTests: {}
+        columnReference:
           columnCounter: 7c47fe16-1e2e-4a1c-ad05-a394bd1c5289
-    join:
-      joinCondition: "FROM {{ ref('SRC', 'CUSTOMER') }}"
+          stepCounter: 6e55a296-d448-43ba-a56e-6298ff9075a6
+        config: {}
+        dataType: TEXT
+        description: Comment
+        name: C_COMMENT
+        nullable: true
+  name: CUSTOMER
+  schema: ""
+  sqlType: Source
+  type: sourceInput
+  version: 1
+type: Node

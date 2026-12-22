@@ -1,0 +1,6 @@
+excludeSelector: ""
+fileVersion: 1
+id: "1"
+includeSelector: "{ location: \"TARGET\" }+"
+name: BUILD_TARGET
+type: Job

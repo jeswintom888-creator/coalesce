@@ -1,9 +1,8 @@
-id: e8d8d3dc-f3e7-4470-962d-1e765b217034
-name: SQL Table
-type: NodeType
-isDisabled: false
 fileVersion: 2
+id: e8d8d3dc-f3e7-4470-962d-1e765b217034
+isDisabled: false
 metadata:
+  defaultStorageLocation: null
   error: null
   nodeMetadataSpec: |
     capitalized: SQL Table
@@ -23,3 +22,5 @@ metadata:
               options:
                 - truncateInsert
                 - append
+name: SQL Table
+type: NodeType

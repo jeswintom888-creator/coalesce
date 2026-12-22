@@ -1,9 +1,0 @@
-id: "1"
-type: Subgraph
-fileVersion: 1
-name: ANALYTICS
-steps:
-  - "0f6d890c-becc-4ac0-b994-161ca8511b0e"
-  - "6a5ded79-eee7-451a-b00b-16d49cd39be2"
-  - "539365da-d630-4bf3-95e4-9c51d1d9d803"
-  - "f43e340d-a94e-4a26-b5fa-df16561ea9e7"
