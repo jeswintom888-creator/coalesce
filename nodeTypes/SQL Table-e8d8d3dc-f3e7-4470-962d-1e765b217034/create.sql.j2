@@ -1,0 +1,11 @@
+{{ stage('Create Table') }}
+CREATE OR REPLACE TABLE {{ ref_no_link(node.location.name, node.name) }} AS
+{{ sources[0].cteString }}
+SELECT * FROM (
+    SELECT
+    {% for col in sources[0].columns %}
+        {{ get_source_transform(col) }} AS "{{ col.name }}"{%- if not loop.last -%}, {% endif %}
+    {% endfor %}
+    {{ sources[0].join }}
+)
+WHERE 1 = 0

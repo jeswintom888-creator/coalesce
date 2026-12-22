@@ -1,0 +1,76 @@
+fileVersion: 1
+id: ceedd3bb-ee59-4b6f-b42e-686033a99ef9
+name: ORDERS
+type: Node
+operation:
+  type: sourceInput
+  sqlType: Source
+  locationName: SRC
+  name: ORDERS
+  metadata:
+    columns:
+      - name: O_ORDERKEY
+        dataType: NUMBER
+        description: "Order key"
+        nullable: false
+        columnReference:
+          stepCounter: ceedd3bb-ee59-4b6f-b42e-686033a99ef9
+          columnCounter: bd5f17c7-93b3-459e-b806-6aee55072a18
+      - name: O_CUSTKEY
+        dataType: NUMBER
+        description: "Customer key"
+        nullable: true
+        columnReference:
+          stepCounter: ceedd3bb-ee59-4b6f-b42e-686033a99ef9
+          columnCounter: 9ee09dbd-d3b6-48b8-a8e9-71294a5ec5ae
+      - name: O_ORDERSTATUS
+        dataType: TEXT
+        description: "Order status"
+        nullable: true
+        columnReference:
+          stepCounter: ceedd3bb-ee59-4b6f-b42e-686033a99ef9
+          columnCounter: 87a26cdf-a78a-4990-af64-340e3952cec9
+      - name: O_TOTALPRICE
+        dataType: NUMBER
+        description: "Total price"
+        nullable: true
+        columnReference:
+          stepCounter: ceedd3bb-ee59-4b6f-b42e-686033a99ef9
+          columnCounter: 474ef6f5-824f-4135-af27-d9c0d9c63806
+      - name: O_ORDERDATE
+        dataType: DATE
+        description: "Order date"
+        nullable: true
+        columnReference:
+          stepCounter: ceedd3bb-ee59-4b6f-b42e-686033a99ef9
+          columnCounter: d26f654d-b4e2-49d7-b62b-0eaa2046eb98
+      - name: O_ORDERPRIORITY
+        dataType: TEXT
+        description: "Order priority"
+        nullable: true
+        columnReference:
+          stepCounter: ceedd3bb-ee59-4b6f-b42e-686033a99ef9
+          columnCounter: 7202352c-9c6e-4f77-879f-0ebb17e00942
+      - name: O_CLERK
+        dataType: TEXT
+        description: "Clerk"
+        nullable: true
+        columnReference:
+          stepCounter: ceedd3bb-ee59-4b6f-b42e-686033a99ef9
+          columnCounter: 2b31c825-3757-43cf-b933-b91fbb75dd35
+      - name: O_SHIPPRIORITY
+        dataType: NUMBER
+        description: "Ship priority"
+        nullable: true
+        columnReference:
+          stepCounter: ceedd3bb-ee59-4b6f-b42e-686033a99ef9
+          columnCounter: 437b23b3-41e9-4123-ac7c-ee69c32d0728
+      - name: O_COMMENT
+        dataType: TEXT
+        description: "Comment"
+        nullable: true
+        columnReference:
+          stepCounter: ceedd3bb-ee59-4b6f-b42e-686033a99ef9
+          columnCounter: 9c6d4974-59b0-460e-90c2-78b1af8ccf16
+    join:
+      joinCondition: "FROM {{ ref('SRC', 'ORDERS') }}"
