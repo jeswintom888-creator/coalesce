@@ -1,0 +1,5 @@
+# Local, machine-specific files (never commit)
+workspace.yml
+.coa/
+node_modules/
+.DS_Store

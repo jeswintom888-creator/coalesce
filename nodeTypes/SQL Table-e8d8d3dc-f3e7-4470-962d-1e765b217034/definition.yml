@@ -1,0 +1,25 @@
+id: e8d8d3dc-f3e7-4470-962d-1e765b217034
+name: SQL Table
+type: NodeType
+isDisabled: false
+fileVersion: 2
+metadata:
+  error: null
+  nodeMetadataSpec: |
+    capitalized: SQL Table
+    short: sqlt
+    plural: SQL Tables
+    tagColor: '#2EB67D'
+
+    annotations:
+      node:
+        - name: writeMode
+          description: How the table is loaded. truncateInsert (default) replaces all rows; append keeps existing rows.
+          parameters:
+            - name: mode
+              type: string
+              isRequired: true
+              default: truncateInsert
+              options:
+                - truncateInsert
+                - append

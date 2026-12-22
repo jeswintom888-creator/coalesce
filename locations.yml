@@ -1,0 +1,5 @@
+defaultStorageMapping: DEV
+locations:
+  - SRC
+  - TARGET
+fileVersion: 1
